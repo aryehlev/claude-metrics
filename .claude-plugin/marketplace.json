@@ -1,0 +1,14 @@
+{
+  "name": "claude-metrics",
+  "owner": {
+    "name": "aryehlev"
+  },
+  "description": "Local Claude Code observability plugin: VictoriaMetrics + VictoriaLogs + VictoriaTraces + Grafana, no Docker required.",
+  "plugins": [
+    {
+      "name": "claude-metrics",
+      "source": "./",
+      "description": "Local, Docker-free observability for Claude Code: VictoriaMetrics + VictoriaLogs + VictoriaTraces + Grafana dashboards for tokens, cost, sessions, traces, and tool usage."
+    }
+  ]
+}

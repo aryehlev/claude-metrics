@@ -1,0 +1,9 @@
+apiVersion: 1
+
+providers:
+  - name: claude-metrics
+    folder: Claude Code
+    type: file
+    allowUiUpdates: true
+    options:
+      path: __CM_HOME__/dashboards

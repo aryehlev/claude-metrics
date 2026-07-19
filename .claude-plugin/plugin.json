@@ -1,0 +1,22 @@
+{
+  "name": "claude-metrics",
+  "displayName": "Claude Metrics",
+  "version": "0.1.0",
+  "description": "Local, Docker-free observability for Claude Code: VictoriaMetrics + VictoriaLogs + VictoriaTraces + Grafana dashboards for tokens, cost, sessions, traces, and tool usage.",
+  "author": {
+    "name": "aryehlev"
+  },
+  "repository": "https://github.com/aryehlev/claude-metrics",
+  "license": "MIT",
+  "keywords": [
+    "telemetry",
+    "opentelemetry",
+    "metrics",
+    "monitoring",
+    "victoriametrics",
+    "grafana",
+    "traces"
+  ],
+  "commands": "./commands/",
+  "hooks": "./hooks/hooks.json"
+}
